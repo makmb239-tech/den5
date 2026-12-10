@@ -1,0 +1,22 @@
+@page
+@model MedicineRecords.Pages.Medicines.CreateModel
+@{ ViewData["Title"] = "Новий препарат"; }
+
+<h1 class="h3 mb-3">Новий препарат</h1>
+
+<div class="row">
+    <div class="col-lg-6">
+        <form method="post" novalidate>
+            <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+            <partial name="_Form" for="Medicine" />
+
+            <button type="submit" class="btn btn-primary">Зберегти</button>
+            <a asp-page="Index" class="btn btn-outline-secondary">Скасувати</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
